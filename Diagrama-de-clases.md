@@ -1,4 +1,6 @@
-![image](https://github.com/user-attachments/assets/e8215089-bb89-497b-98d6-3e6b203a525c)
+
+![image](https://github.com/user-attachments/assets/ea44829c-c476-4aa4-9d4c-f674cfdc0db4)
+
 
 # Introducción al Aplicativo y su Funcionamiento
 
@@ -76,3 +78,5 @@ El aplicativo ofrece una solución integral para la mensajería distribuida, com
   Gracias a la arquitectura de Apache Kafka, que gestiona la división de cargas en particiones y la replicación de datos, asegurando la tolerancia a fallos y un procesamiento paralelo eficiente.
 
 Esta arquitectura modular es adecuada tanto para ambientes de desarrollo y pruebas como para despliegues en producción, y facilita la creación de aplicaciones que requieren procesamiento paralelo, alta disponibilidad y una administración dinámica de los flujos de datos.
+
+
